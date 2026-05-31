@@ -1,0 +1,4 @@
+src-tauri/target/
+src-tauri/resources/ffmpeg*
+node_modules/
+.DS_Store
